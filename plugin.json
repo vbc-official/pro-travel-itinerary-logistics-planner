@@ -1,0 +1,17 @@
+{
+  "name": "pro-travel-itinerary-logistics-planner",
+  "displayName": "Planning Friction-Free Business and Personal Travel Itineraries (Lên lịch trình công tác và du lịch cá nhân mượt mà, ít rủi ro)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-travel-itinerary-logistics-planner",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Planning Friction-Free Business and Personal Travel Itineraries | Lên lịch trình công tác và du lịch cá nhân mượt mà, ít rủi ro - Hoạch định lịch trình di chuyển công tác và cá nhân",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-travel-itinerary-logistics-planner (Lên lịch trình công tác và du lịch cá nhân mượt mà, ít rủi ro) to my current task",
+    "Validate inputs and checklist for pro-travel-itinerary-logistics-planner"
+  ]
+}
